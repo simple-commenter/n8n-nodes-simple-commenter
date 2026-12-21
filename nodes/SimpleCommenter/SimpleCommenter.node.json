@@ -1,0 +1,18 @@
+{
+	"node": "@simple-commenter/n8n-nodes-simple-commenter.simpleCommenter",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Productivity"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://www.simplecommenter.com/docs/integrations/automation#create-a-key"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://www.simplecommenter.com/docs/integrations/automation"
+			}
+		]
+	}
+}

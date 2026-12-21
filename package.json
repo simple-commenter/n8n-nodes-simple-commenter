@@ -1,0 +1,63 @@
+{
+	"name": "@simple-commenter/n8n-nodes-simple-commenter",
+	"version": "0.1.0",
+	"description": "n8n nodes for Simple Commenter: start a workflow on website feedback, replies, status changes and dev briefs, and reply to, update or create comments with one automation key.",
+	"license": "MIT",
+	"homepage": "https://www.simplecommenter.com/docs/integrations/automation",
+	"keywords": [
+		"n8n-community-node-package",
+		"simple-commenter",
+		"website-feedback",
+		"client-feedback",
+		"bug-reporting"
+	],
+	"author": {
+		"name": "Simple Commenter",
+		"email": "info@simplecommenter.com",
+		"url": "https://www.simplecommenter.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/simple-commenter/n8n-nodes-simple-commenter.git"
+	},
+	"bugs": {
+		"url": "https://github.com/simple-commenter/n8n-nodes-simple-commenter/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"pretest": "n8n-node build",
+		"test": "node --test test/*.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/SimpleCommenterApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/SimpleCommenter/SimpleCommenter.node.js",
+			"dist/nodes/SimpleCommenter/SimpleCommenterTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.6.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
